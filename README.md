@@ -111,10 +111,18 @@ Sources of noise : devices
     
    <img width="555" height="695" alt="image" src="https://github.com/user-attachments/assets/94b19ad7-8dd2-44e6-b8b8-063b15f7f248" />
 
-# Actual analysis 
-   * Vibrations measured with 2 devices mounted in ceiling. Sound in both pictures is from the same source.
+# Actual analysis - Correlation
+   * Vibrations measured with 2 devices mounted in ceiling and one microphone. Sound in both pictures is from       the same source.
    * Both ceiling vibration FFT peaks can be seen on two different devices, 30 Hz and ~42Hz. 42Hz peak is also      captured in audio FFT.
    * Also  ~42Hz and ~46Hz vibrations peaks can be clearly seen from audio FFT
 
 
 <img width="1260" height="971" alt="Correlations_VibrIn2Locs_Sound" src="https://github.com/user-attachments/assets/2f66af0e-0018-4719-b14a-3e13abaab677" />
+
+# Actual analysis - Closer look at the vibrations
+
+
+https://github.com/user-attachments/assets/4d3e67bc-1211-4e00-8d53-d41d11599e8e
+
+
+<img width="1320" height="2280" alt="a71_10 0 0 61_AccZ_20261125_011725" src="https://github.com/user-attachments/assets/1e0901b4-e133-4c0b-98a3-ecc748559571" />
