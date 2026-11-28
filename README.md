@@ -121,8 +121,10 @@ Sources of noise : devices
 
 # Actual analysis - Closer look at the vibrations
 
+* Video below shows >1Hz and ~46Hz varying amplitudes with near-by frequencies
+* python C:\data\tasks_parq\animate_accz.py  C:\Data\Analyzer\data\accz_20261125_011* --window 15 --fmax 48 --ymax 0.0033  --duration 100 --step 0.1 --save a71_20261125.mp4 ; ii .\a71_20261125.mp4
 
 https://github.com/user-attachments/assets/4d3e67bc-1211-4e00-8d53-d41d11599e8e
 
-
+* Also we can see sound at same frequencies
 <img width="1320" height="2280" alt="a71_10 0 0 61_AccZ_20261125_011725" src="https://github.com/user-attachments/assets/1e0901b4-e133-4c0b-98a3-ecc748559571" />
