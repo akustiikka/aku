@@ -128,3 +128,10 @@ https://github.com/user-attachments/assets/4d3e67bc-1211-4e00-8d53-d41d11599e8e
 
 * Also we can see sound at same frequencies
 <img width="1320" height="2280" alt="a71_10 0 0 61_AccZ_20261125_011725" src="https://github.com/user-attachments/assets/1e0901b4-e133-4c0b-98a3-ecc748559571" />
+
+* More details ( python C:\data\tasks_parq\animate_accz.py  C:\Data\Analyzer\data\accz_20261125_01* --window 100 --fmax 48 --ymax 0.002  --duration 3900 --step 4.1 --save a71_20261125_28-48hz.mp4 --fmin 29)
+
+
+
+
+* 
