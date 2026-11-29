@@ -134,4 +134,8 @@ https://github.com/user-attachments/assets/4d3e67bc-1211-4e00-8d53-d41d11599e8e
 
 
 
-* 
+* ~12Hz infrasound at bedroom
+
+https://github.com/user-attachments/assets/1118ae8f-4bce-492f-99d7-ff1ba16955d9
+
+
